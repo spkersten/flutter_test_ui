@@ -60,7 +60,6 @@ void testUI(
   WidgetTesterCallback callback, {
   bool skip = false,
   Timeout? timeout,
-  Duration? initialTimeout,
   bool semanticsEnabled = true,
   TestVariant<Object?> variant = const DefaultTestVariant(),
 }) {
@@ -73,7 +72,6 @@ void testUI(
     },
     skip: skip,
     timeout: timeout,
-    initialTimeout: initialTimeout,
     semanticsEnabled: semanticsEnabled,
     variant: variant,
   );
